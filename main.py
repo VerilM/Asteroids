@@ -44,6 +44,7 @@ def main():
 
         updatable.update(dt)
 
+        # Check if every asteroid collides with the player object
         for a in asteroids:
             if a.collides_with(player):
                 log_event("player_hit")
